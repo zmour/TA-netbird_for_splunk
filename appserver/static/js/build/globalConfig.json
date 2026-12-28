@@ -478,7 +478,7 @@
     "meta": {
         "name": "TA-netbird_for_splunk",
         "restRoot": "TA_netbird_for_splunk",
-        "version": "1.0.0",
+        "version": "1.0.1",
         "displayName": "NetBird Zero Trust VPN Audit Add-on for Splunk",
         "schemaVersion": "0.0.10",
         "supportedThemes": [
